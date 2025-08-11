@@ -21,6 +21,15 @@ importers:
       '@eslint/js':
         specifier: ^9.32.0
         version: 9.33.0
+      '@types/node':
+        specifier: ^24.2.1
+        version: 24.2.1
+      '@types/office-js':
+        specifier: ^1.0.524
+        version: 1.0.524
+      '@types/office-runtime':
+        specifier: ^1.0.35
+        version: 1.0.35
       '@types/react':
         specifier: ^19.1.9
         version: 19.1.9
@@ -42,10 +51,16 @@ importers:
       globals:
         specifier: ^16.3.0
         version: 16.3.0
+      office-addin-cli:
+        specifier: ^2.0.3
+        version: 2.0.3
       office-addin-debugging:
         specifier: ^6.0.3
         version: 6.0.3(@microsoft/teamsapp-cli@3.0.2)
       office-addin-dev-certs:
+        specifier: ^2.0.3
+        version: 2.0.3
+      office-addin-manifest:
         specifier: ^2.0.3
         version: 2.0.3
       office-toolbox:
@@ -738,6 +753,12 @@ packages:
 
   '@types/node@24.2.1':
     resolution: {integrity: sha512-DRh5K+ka5eJic8CjH7td8QpYEV6Zo10gfRkjHCO3weqZHWDtAaSTFtl4+VMqOJ4N5jcuhZ9/l+yy8rVgw7BQeQ==}
+
+  '@types/office-js@1.0.524':
+    resolution: {integrity: sha512-JYZHEOwKrX0D9eNoxzuGA7VSRfU6hwSEBs2KHajdzpjfvT259EohY5IZI7mFKIPMqAgg/5oiMPkSYpjLKExzHQ==}
+
+  '@types/office-runtime@1.0.35':
+    resolution: {integrity: sha512-qrP3bkDNoPY6WZMTOoutFdkZHdK91OUC1/Ohzw94bE8OD8pVoPjHKSoYaS+NlTFyXH3SNKYmQU+E6o966zARIA==}
 
   '@types/react-dom@19.1.7':
     resolution: {integrity: sha512-i5ZzwYpqjmrKenzkoLM2Ibzt6mAsM7pxB6BCIouEVVmgiqaMj1TjaK7hnA36hbW5aZv20kx7Lw6hWzPWg0Rurw==}
@@ -3816,6 +3837,10 @@ snapshots:
   '@types/node@24.2.1':
     dependencies:
       undici-types: 7.10.0
+
+  '@types/office-js@1.0.524': {}
+
+  '@types/office-runtime@1.0.35': {}
 
   '@types/react-dom@19.1.7(@types/react@19.1.9)':
     dependencies:

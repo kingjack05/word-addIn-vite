@@ -5,6 +5,12 @@ Word add-ins are integrations built by third parties into Word by using [Word Ja
 ## Prerequisites
 
 - [Node.js](https://nodejs.org) 16, 18, or 20 (18 is preferred) and [npm](https://www.npmjs.com/get-npm). To verify that you've already installed these tools, run the commands `node -v` and `npm -v` in your terminal.
+- [pnpm]
+
+## Development
+1. Start the server: run `pnpm run dev`
+2. Debugging: 
+    a. In MS Word Client: run `pnpm run start:desktop`
 
 ## Understand the project
 
