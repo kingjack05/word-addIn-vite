@@ -2,14 +2,17 @@
 
 Word add-ins are integrations built by third parties into Word by using [Word JavaScript API](https://learn.microsoft.com/en-us/office/dev/add-ins/reference/overview/word-add-ins-reference-overview) and [Office Platform capabilities](https://learn.microsoft.com/en-us/office/dev/add-ins/overview/office-add-ins).
 
+This template uses vite and react for better DX. 
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org) 16, 18, or 20 (18 is preferred) and [npm](https://www.npmjs.com/get-npm). To verify that you've already installed these tools, run the commands `node -v` and `npm -v` in your terminal.
-- [pnpm]
+- pnpm
 
 ## Development
 1. Start the server: run `pnpm run dev`
-2. Debugging: 
+2. Debugging:
+    
     a. In MS Word Client: run `pnpm run start:desktop`
 
 ## Understand the project
@@ -26,11 +29,3 @@ All the information about Office Add-ins is found in our [official documentation
 Did you experience any problems? [Create an issue](https://aka.ms/officedevkitnewissue) and we'll help you out.
 
 Want to learn more about new features and best practices for the Office platform? [Join the Microsoft Office Add-ins community call](https://learn.microsoft.com/office/dev/add-ins/overview/office-add-ins-community-call).
-
-## Copyright
-
-Copyright (c) 2024 Microsoft Corporation. All rights reserved.
-
-## Disclaimer
-
-**THIS CODE IS PROVIDED *AS IS* WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
